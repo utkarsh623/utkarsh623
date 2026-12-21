@@ -11,9 +11,18 @@ Full-Stack MERN & Flutter Developer | B.Tech (IT) @ IIIT Una | 250+ LeetCode pro
 
 ## 🚀 Featured Projects
 
-- **[AI-Powered Interview & Resume Platform](https://github.com/utkarsh623/ai-interview-platform2026)** — Voice mock interviews, DSA simulator, and ATS resume parser using Flutter, Riverpod, Node.js, Express.js, Supabase, `pg-boss`, and Gemini API.
-- **[ScanLearn](https://github.com/utkarsh623/scanlearn2026)** — Cross-platform multimodal vision scanner with offline caching (`Hive` + Supabase) and Riverpod state management.
+- **[CivicConnect](https://github.com/utkarsh623/CivicConnect-Smart-Public-Issue-Reporting-Resolution-Platform)** — Full-stack civic-issue reporting and resolution platform built as an npm-workspaces TypeScript monorepo.
+- **[InfraAssist](https://github.com/utkarsh623/AI-Powered-Assistant-for-On-Premises-and-Cloud-Infrastructure)** — RAG-powered advisory assistant for on-premises and cloud infrastructure setup and troubleshooting (Flutter, Express 5, TypeScript, PostgreSQL/`pgvector`, Gemini API).
+- **[AI-Powered Interview & Resume Platform](https://github.com/utkarsh623/ai-interview-platform)** — Voice mock interviews, DSA simulator, and ATS resume parser using Flutter, Riverpod, Node.js, Express.js, Supabase, `pg-boss`, and Gemini API.
+- **[ScanLearn](https://github.com/utkarsh623/scanlearn)** — Cross-platform multimodal vision scanner with offline caching (`Hive` + Supabase) and Riverpod state management.
 - **Full-Stack E-Commerce App** *(In Progress)* — End-to-end Flutter + backend commerce app with auth, catalog search/filters, cart, wishlist, orders, coupons, and payments.
+
+## 🌱 Open Source
+
+- Actively contributing to Flutter, JavaScript/Node.js, and Python open-source projects.
+<!-- Add merged PR links here once they land, e.g.:
+- **[org/repo](https://github.com/org/repo/pull/123)** — One-line summary of the fix.
+-->
 
 ## 📊 GitHub Stats
 
