@@ -2,7 +2,7 @@
 
 I study Information Technology at **IIIT Una** and build web and mobile apps with **TypeScript, Node.js and Flutter**. I also practice data structures and algorithms in C++ and have solved **250+ problems** on LeetCode.
 
-[LinkedIn](https://www.linkedin.com/in/utkarsh-chaudhary-62a867324/) · [LeetCode](https://leetcode.com/u/utkarsh_00/) · [lucky.24370@gmail.com](mailto:lucky.24370@gmail.com)
+[Portfolio](https://utkarsh-chaudhary.utkarsh-chau-6998.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/utkarsh-chaudhary-62a867324/) · [LeetCode](https://leetcode.com/u/utkarsh_00/) · [lucky.24370@gmail.com](mailto:lucky.24370@gmail.com)
 
 ## Featured projects
 
